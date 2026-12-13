@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>配当暦（Haito Goyomi）サポート</title>
+<style>
+  :root { --ink: #1F2328; --sub: #5F6670; --line: #E3E6E8; --accent: #1F6F5C; }
+  html { background: #F6F7F6; }
+  body { margin: 0; min-height: 100vh; background: #F6F7F6; color: var(--ink);
+         font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", "Meiryo", sans-serif; line-height: 1.8; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  .head { display: flex; gap: 16px; align-items: center; margin-bottom: 16px; }
+  .head img { width: 72px; height: 72px; border-radius: 10px; border: 1px solid var(--line); flex: none; }
+  h1 { font-size: 1.4rem; margin: 0; }
+  h1 span { color: var(--accent); }
+  h2 { font-size: 1.05rem; margin-top: 28px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 8px 20px 20px; }
+  .sub { color: var(--sub); font-size: 0.92rem; }
+  a { color: var(--accent); word-break: break-all; }
+  dt { font-weight: bold; margin-top: 14px; }
+  dd { margin: 4px 0 0; }
+</style>
+</head>
+<body>
+<main>
+  <div class="head">
+    <img src="icon.png" alt="配当暦のアイコン">
+    <h1>配当暦（<span>Haito Goyomi</span>）サポート</h1>
+  </div>
+  <div class="card">
+    <h2>お問い合わせ</h2>
+    <p>不具合のご報告・ご意見は、次のメールアドレスまでお送りください。<br>
+      <strong><a href="mailto:pocopoco.works@gmail.com">pocopoco.works@gmail.com</a></strong></p>
+    <p>ご利用の端末（例：iPhone 15）と OS のバージョン、起きたことをお書き添えいただけると助かります。個別の銘柄や税金についてのご相談にはお答えできません。</p>
+
+    <h2>使い方</h2>
+    <ol>
+      <li>銘柄のタブの＋から、銘柄名・株数・1株配当（年間）・入金月を入れて保存します</li>
+      <li>ホームと暦に、年間と月ごとの見込み（税引前・手取り）が出ます</li>
+      <li>入金があったら［受け取った］を押して記録します。見込みの額がそのまま入るので、違うときだけ直してください</li>
+      <li>株主優待は、優待のタブの＋から内容と権利確定月を登録し、届いた・使ったの状態と有効期限を記録します</li>
+    </ol>
+
+    <h2>よくある質問</h2>
+    <dl>
+      <dt>株価や配当の額は自動で入りますか</dt>
+      <dd>入りません。銘柄名・株数・配当の額などは、すべてご自身で入力していただきます。証券会社の口座とも接続しません。</dd>
+      <dt>税金はどう計算していますか</dt>
+      <dd>国内株の課税口座は、支払いの回ごとに所得税 15.315% と住民税 5% を引きます（それぞれ円未満切り捨て）。NISA は税なしで計算します（受取方法が株式数比例配分方式の場合）。米国株は、設定で入れた想定為替レートで円に直し、米国の税 10% を引いてから計算します。外国税額控除などの確定申告による差は含みません。</dd>
+      <dt>中間配当と期末配当で額が違います</dt>
+      <dd>銘柄の登録画面の「回ごとに入力する」で、入金月ごとの1株配当を入れられます。</dd>
+      <dt>見込みと実際の入金額が違います</dt>
+      <dd>見込みは入力値と一般的な税率からの計算です。実際の額は証券会社の取引報告書などでご確認のうえ、記録の額を直してください。株数や配当をあとから変えても、記録済みの実績は変わりません。</dd>
+      <dt>米国株の配当をドルで受け取りました</dt>
+      <dd>実績は円（手取り）で記録します。証券会社の円での受取額を入れてください。</dd>
+      <dt>投資信託の分配金は記録できますか</dt>
+      <dd>分配金の種類によって税の扱いが変わり、正しく計算できないため、対象外です。</dd>
+      <dt>通知が多すぎる・来ない</dt>
+      <dd>お知らせは1日1件までです。設定の「通知」で、入金予定月・権利確定月・優待の有効期限のそれぞれのオン／オフ、何日前に知らせるか、時刻（9:00〜20:00）を選べます。来ないときは、iPhone の［設定］→［通知］→［配当暦］で通知が許可されているかご確認ください。</dd>
+      <dt>機種変更でデータを引き継げますか</dt>
+      <dd>データは端末の中にだけ保存しています。機種変更の前に、設定の「JSON に書き出す」でファイルを保存し、新しい端末で「JSON から読み込む」を使ってください。受取の記録と銘柄は CSV にも書き出せます。</dd>
+      <dt>データを消したい</dt>
+      <dd>設定の「すべてのデータを消す」で、銘柄・優待・受取の記録・目標をすべて消せます。2回確認があり、消したデータは元に戻せません。</dd>
+      <dt>課金や広告はありますか</dt>
+      <dd>課金はありません。画面の下に広告が表示されます（入力中は表示しません）。また、保存や、入力・振り返りなどを閉じる操作の5回に1回、ホームや一覧に戻るときに画面全体の広告が表示されることがあります（前回から3分以上あけ、使い始めた日・入力中・通知から開いた直後は表示しません）。設定から動画広告を見ると、24時間、画面全体の広告を止められます（見るかどうかは自由です）。</dd>
+    </dl>
+
+    <h2>ご注意</h2>
+    <p class="sub">このアプリは、配当と株主優待をご自身で記録・計算するためのツールです。特定の銘柄の売買をすすめたり、投資の助言をしたりするものではありません。見込み額は入力された内容と一般的な税率から計算した目安で、実際の受取額とは異なることがあります。正確な金額は証券会社の取引報告書などでご確認ください。</p>
+
+    <h2>プライバシーポリシー</h2>
+    <p><a href="privacy.html">プライバシーポリシーはこちら</a></p>
+  </div>
+</main>
+</body>
+</html>
